@@ -6,7 +6,7 @@
         public required string CategoryCode { get; set; }
         public required string MarketCode { get; set; }
         public double Price { get; set; }
-        public required string Currency { get; set; }
+        public required string CurrencyCode { get; set; }
         public DateTime Timestamp { get; set; }
     }
 }
